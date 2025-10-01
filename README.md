@@ -17,7 +17,7 @@ First Repository
   This is my first time using GitHub! I am creating my first repository for my BAIS Pro Prep Course!
 
   ## **Tools Used**
-  Hopinh to use programming languages for projects in the near future, such as python and SQL.
+  Hoping to use programming languages for projects in the near future, such as python and SQL.
 
   ## **Files Used**
   No files were used for this assignment
